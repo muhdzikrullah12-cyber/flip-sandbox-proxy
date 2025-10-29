@@ -1,0 +1,5 @@
+{
+  "name": "flip-sandbox-proxy",
+  "version": "1.0.0",
+  "type": "module"
+}
